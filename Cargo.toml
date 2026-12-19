@@ -1,0 +1,17 @@
+[package]
+name = "madness_outpost"
+version = "0.1.0"
+edition = "2021"
+description = "AI vs AI 2D sandbox: send a squad to clear a procedurally generated outpost."
+
+[dependencies]
+macroquad = { version = "0.4", default-features = false }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = true
+
+[profile.dev]
+opt-level = 1
